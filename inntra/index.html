@@ -1,0 +1,1177 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>inttra官网提交补料_INTTRA补料提交指南_航运补料流程与FAQ</title>
+<meta name="description" content="INNTRA官网提交补料实操指南：梳理补料提交流程、常见报错、截止时间与表单字段填写要点，提供自查清单与FAQ，帮助出口企业高效完成INNTRA补料提交。">
+<meta name="keywords" content="inttra官网提交补料,INNTRA补料,提交补料,航运补料,提单补料">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="inttra官网提交补料_INTTRA补料提交指南_航运补料流程与FAQ">
+<meta property="og:description" content="INNTRA官网提交补料的流程、字段要点、常见报错与自查清单，一页看懂补料提交。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.example-cargo.com/inttra-submit-supplement/">
+<style>
+:root{
+  --brand:#0d5c6b;
+  --brand-dark:#083f4a;
+  --brand-light:#e7f3f5;
+  --accent:#e2803a;
+  --accent-dark:#c05f1c;
+  --ink:#12242a;
+  --ink-soft:#3f5258;
+  --line:#d3e0e3;
+  --bg:#f5f9fa;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(13,92,107,.10);
+  --shadow-lg:0 16px 40px rgba(13,92,107,.16);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover{color:var(--accent-dark);}
+a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{
+  outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;
+}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;letter-spacing:.2px;}
+h1{font-size:clamp(1.6rem,4.2vw,2.6rem);}
+h2{font-size:clamp(1.3rem,2.8vw,1.85rem);}
+h3{font-size:clamp(1.05rem,2vw,1.25rem);}
+p{margin:0 0 1em;color:var(--ink-soft);}
+.wrap{width:min(1160px,92vw);margin:0 auto;}
+section{scroll-margin-top:78px;}
+
+/* ===== 顶部 ===== */
+.topbar{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.7rem 0;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.15rem;color:var(--brand-dark);white-space:nowrap;
+}
+.logo .mark{
+  width:34px;height:34px;border-radius:9px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),#14909f);
+  color:#fff;display:grid;place-items:center;font-size:.85rem;font-weight:800;
+}
+.nav-links{display:flex;gap:.15rem;flex-wrap:wrap;align-items:center;}
+.nav-links a{
+  padding:.45rem .7rem;border-radius:8px;font-size:.94rem;color:var(--ink-soft);font-weight:600;
+  transition:background .2s,color .2s;
+}
+.nav-links a:hover,.nav-links a.active{background:var(--brand-light);color:var(--brand-dark);}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:var(--white);
+  color:var(--brand-dark);border-radius:10px;padding:.45rem .7rem;font-size:1rem;cursor:pointer;
+  font-weight:700;
+}
+@media (max-width:900px){
+  .nav-toggle{display:block;}
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;
+    background:var(--white);border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;gap:0;
+    padding:.4rem 4vw 1rem;display:none;box-shadow:var(--shadow);
+  }
+  .nav-links.open{display:flex;}
+  .nav-links a{padding:.75rem .5rem;border-bottom:1px solid #eef4f5;}
+}
+
+/* ===== Hero ===== */
+.hero{
+  background:
+    radial-gradient(1200px 500px at 85% -10%, rgba(20,144,159,.25), transparent 60%),
+    linear-gradient(160deg,var(--brand-dark),var(--brand) 68%);
+  color:#eaf6f8;
+  padding:clamp(2.5rem,6vw,4.5rem) 0 clamp(2.2rem,5vw,3.6rem);
+  position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -60% -10%;height:220px;
+  background:radial-gradient(closest-side,rgba(255,255,255,.16),transparent);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;}
+.hero h1{color:#fff;}
+.hero h1 em{font-style:normal;color:#ffd7a8;}
+.hero p{color:#cfe6ea;font-size:1.02rem;max-width:46ch;}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  padding:.32rem .8rem;border-radius:999px;font-size:.82rem;font-weight:700;
+  color:#fff;margin-bottom:1rem;
+}
+.eyebrow .dot{width:8px;height:8px;border-radius:50%;background:#7be0c4;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.72rem 1.35rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(226,128,58,.35);}
+.btn-primary:hover{background:var(--accent-dark);color:#fff;transform:translateY(-2px);}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.45);}
+.btn-ghost:hover{background:rgba(255,255,255,.22);color:#fff;transform:translateY(-2px);}
+.hero-card{
+  background:rgba(255,255,255,.96);border-radius:18px;padding:1.2rem 1.3rem;
+  box-shadow:var(--shadow-lg);color:var(--ink);
+}
+.hero-card h2{font-size:1rem;color:var(--brand-dark);margin-bottom:.7rem;}
+.hero-figure{border-radius:12px;overflow:hidden;margin-bottom:.9rem;}
+.hero-figure img{width:100%;aspect-ratio:16/9;object-fit:cover;}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;text-align:center;}
+.hero-stats div{background:var(--brand-light);border-radius:10px;padding:.55rem .3rem;}
+.hero-stats strong{display:block;color:var(--brand-dark);font-size:1.15rem;line-height:1.2;}
+.hero-stats span{font-size:.74rem;color:var(--ink-soft);}
+@media (max-width:900px){
+  .hero-grid{grid-template-columns:1fr;}
+}
+
+/* ===== 通用区块 ===== */
+.pad{padding:clamp(2.2rem,5vw,3.6rem) 0;}
+.sec-head{max-width:70ch;margin-bottom:1.6rem;}
+.sec-head .kicker{
+  color:var(--accent-dark);font-weight:800;font-size:.82rem;letter-spacing:2px;
+  text-transform:uppercase;display:block;margin-bottom:.35rem;
+}
+.alt{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+
+/* ===== 流程步骤 ===== */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1rem;}
+.step{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem 1.15rem 1.05rem;position:relative;transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.step:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#b7d6db;}
+.step .num{
+  width:34px;height:34px;border-radius:10px;background:var(--brand);color:#fff;
+  display:grid;place-items:center;font-weight:800;font-size:.95rem;margin-bottom:.7rem;
+}
+.step h3{font-size:1.02rem;color:var(--brand-dark);margin-bottom:.35rem;}
+.step p{font-size:.93rem;margin:0;}
+
+/* ===== 筛选 + 卡片 ===== */
+.filterbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.2rem;}
+.chip{
+  border:1px solid var(--line);background:var(--white);color:var(--ink-soft);
+  padding:.42rem .95rem;border-radius:999px;font-size:.88rem;font-weight:700;cursor:pointer;
+  transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand);}
+.search-box{position:relative;flex:1 1 240px;min-width:200px;}
+.search-box input{
+  width:100%;padding:.55rem .9rem .55rem 2.2rem;border-radius:999px;
+  border:1px solid var(--line);background:var(--white);font-size:.9rem;color:var(--ink);
+}
+.search-box input::placeholder{color:#8ba0a5;}
+.search-box .ico{position:absolute;left:.85rem;top:50%;transform:translateY(-50%);color:#8ba0a5;font-size:.9rem;}
+.result-note{font-size:.85rem;color:var(--ink-soft);margin:0 0 1rem;}
+
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.1rem;}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#b7d6db;}
+.card .thumb{overflow:hidden;background:#dcebed;}
+.card .thumb img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .35s;}
+.card:hover .thumb img{transform:scale(1.05);}
+.card-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.tag{
+  display:inline-block;font-size:.75rem;font-weight:800;color:var(--brand-dark);
+  background:var(--brand-light);border-radius:999px;padding:.15rem .6rem;align-self:flex-start;
+}
+.card h3{font-size:1.03rem;color:var(--ink);margin:0;}
+.card p{font-size:.9rem;margin:0;color:var(--ink-soft);}
+.card .meta{font-size:.78rem;color:#7d9298;margin-top:auto;}
+.card-actions{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.7rem;}
+.mini{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.32rem .8rem;
+  font-size:.82rem;font-weight:700;color:var(--ink-soft);cursor:pointer;transition:all .18s;
+  display:inline-flex;align-items:center;gap:.3rem;
+}
+.mini:hover{border-color:var(--accent);color:var(--accent-dark);}
+.mini.liked{background:#fdeee2;border-color:var(--accent);color:var(--accent-dark);}
+.mini.saved{background:var(--brand-light);border-color:var(--brand);color:var(--brand-dark);}
+.empty{
+  grid-column:1/-1;text-align:center;padding:2rem 1rem;color:var(--ink-soft);
+  background:var(--white);border:1px dashed var(--line);border-radius:var(--radius);
+}
+
+/* ===== 字段表格 ===== */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:var(--white);}
+table{width:100%;border-collapse:collapse;min-width:620px;font-size:.92rem;}
+caption{text-align:left;padding:.8rem 1rem;color:var(--ink-soft);font-size:.86rem;}
+th,td{padding:.75rem 1rem;text-align:left;border-bottom:1px solid #edf3f4;vertical-align:top;}
+th{background:var(--brand-light);color:var(--brand-dark);font-weight:800;white-space:nowrap;}
+tbody tr:hover{background:#f9fcfc;}
+td strong{color:var(--ink);}
+
+/* ===== 数据 + 提示 ===== */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.2rem,3vw,2.4rem);align-items:start;}
+@media (max-width:860px){.split{grid-template-columns:1fr;}}
+.panel{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.25rem;box-shadow:var(--shadow);
+}
+.checklist{list-style:none;padding:0;margin:0;}
+.checklist li{
+  display:flex;gap:.6rem;align-items:flex-start;padding:.5rem 0;border-bottom:1px dashed #e6eef0;font-size:.93rem;
+  color:var(--ink-soft);
+}
+.checklist li:last-child{border-bottom:0;}
+.checklist .tick{
+  flex:0 0 auto;width:20px;height:20px;border-radius:6px;background:var(--brand-light);
+  color:var(--brand-dark);display:grid;place-items:center;font-size:.75rem;font-weight:800;margin-top:.22rem;
+}
+.timeline{border-left:3px solid var(--brand-light);padding-left:1.1rem;margin:0;list-style:none;}
+.timeline li{position:relative;padding-bottom:1.1rem;}
+.timeline li::before{
+  content:"";position:absolute;left:-1.5rem;top:.5rem;width:11px;height:11px;border-radius:50%;
+  background:var(--accent);box-shadow:0 0 0 3px #fdeee2;
+}
+.timeline strong{display:block;color:var(--brand-dark);font-size:.95rem;}
+.timeline span{font-size:.88rem;color:var(--ink-soft);}
+
+/* ===== FAQ ===== */
+.faq{display:grid;gap:.7rem;}
+details{
+  background:var(--white);border:1px solid var(--line);border-radius:12px;
+  padding:.2rem .95rem;transition:border-color .2s,box-shadow .2s;
+}
+details[open]{border-color:#b7d6db;box-shadow:var(--shadow);}
+summary{
+  cursor:pointer;font-weight:700;color:var(--brand-dark);padding:.85rem 0;font-size:.98rem;
+  list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+summary::-webkit-details-marker{display:none;}
+summary::after{content:"+";font-size:1.25rem;color:var(--accent);font-weight:800;line-height:1;}
+details[open] summary::after{content:"–";}
+details p{font-size:.93rem;margin:.1rem 0 1rem;}
+
+/* ===== 评论/互动 ===== */
+.interact-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem;}
+.note-card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem 1.15rem;display:flex;flex-direction:column;gap:.6rem;
+}
+.note-card .head{display:flex;align-items:center;gap:.7rem;}
+.avatar{
+  width:40px;height:40px;border-radius:50%;background:linear-gradient(135deg,var(--brand),#14909f);
+  color:#fff;display:grid;place-items:center;font-weight:800;font-size:.9rem;flex:0 0 auto;
+}
+.note-card .name{font-weight:700;color:var(--ink);font-size:.95rem;}
+.note-card .role{font-size:.78rem;color:#7d9298;}
+.note-card p{font-size:.9rem;margin:0;}
+.note-actions{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:auto;}
+
+/* ===== CTA ===== */
+.cta{
+  background:linear-gradient(150deg,var(--brand-dark),var(--brand));
+  color:#eaf6f8;border-radius:20px;padding:clamp(1.8rem,4vw,2.8rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+}
+.cta h2{color:#fff;margin-bottom:.5rem;}
+.cta p{color:#cfe6ea;margin:0;}
+.cta-form{display:flex;flex-direction:column;gap:.6rem;}
+.cta-form input{
+  padding:.7rem .95rem;border-radius:10px;border:1px solid rgba(255,255,255,.35);
+  background:rgba(255,255,255,.12);color:#fff;font-size:.92rem;
+}
+.cta-form input::placeholder{color:#b8d6db;}
+.cta-form input:focus{background:rgba(255,255,255,.2);}
+@media (max-width:860px){.cta{grid-template-columns:1fr;}}
+
+/* ===== 页脚 ===== */
+footer{
+  background:#0a2c33;color:#a9c6cb;padding:2.6rem 0 1.4rem;margin-top:0;
+  font-size:.9rem;
+}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;}
+footer h3{color:#fff;font-size:.95rem;margin-bottom:.7rem;}
+footer a{color:#a9c6cb;}
+footer a:hover{color:#fff;}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.42rem;}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.6rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#7fa0a6;
+}
+@media (max-width:860px){.foot-grid{grid-template-columns:1fr 1fr;}}
+@media (max-width:520px){.foot-grid{grid-template-columns:1fr;}}
+
+/* ===== 回到顶部 + Toast + 弹窗 ===== */
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:70;
+  width:46px;height:46px;border-radius:50%;border:none;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.15rem;box-shadow:var(--shadow-lg);
+  display:grid;place-items:center;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+#toTop.show{opacity:1;pointer-events:auto;}
+#toTop:hover{background:var(--brand-dark);transform:translateY(-3px);}
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#0a2c33;color:#eaf6f8;padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;
+  box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:90;
+  font-weight:600;
+}
+#toast.show{opacity:1;transform:translate(-50%,0);}
+.modal-back{
+  position:fixed;inset:0;background:rgba(6,26,31,.6);z-index:100;
+  display:none;align-items:center;justify-content:center;padding:1rem;
+}
+.modal-back.open{display:flex;}
+.modal{
+  background:var(--white);border-radius:18px;max-width:520px;width:100%;
+  max-height:86vh;overflow:auto;padding:1.4rem 1.5rem;box-shadow:var(--shadow-lg);
+  position:relative;
+}
+.modal h3{color:var(--brand-dark);margin-bottom:.5rem;}
+.modal p{font-size:.93rem;}
+.modal .close{
+  position:absolute;top:.7rem;right:.8rem;border:none;background:var(--brand-light);
+  color:var(--brand-dark);width:32px;height:32px;border-radius:50%;cursor:pointer;font-size:1rem;font-weight:800;
+}
+.modal .close:hover{background:#d3e8eb;}
+.modal label{display:block;font-size:.86rem;font-weight:700;color:var(--ink);margin:.7rem 0 .3rem;}
+.modal input,.modal textarea{
+  width:100%;padding:.6rem .8rem;border:1px solid var(--line);border-radius:10px;font-size:.9rem;
+  font-family:inherit;color:var(--ink);
+}
+.modal textarea{min-height:88px;resize:vertical;}
+.form-note{font-size:.8rem;color:#7d9298;margin-top:.6rem;}
+
+/* reveal 动效 */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .55s ease,transform .55s ease;}
+.reveal.in{opacity:1;transform:none;}
+@media (prefers-reduced-motion:reduce){
+  .reveal{opacity:1;transform:none;transition:none;}
+  html{scroll-behavior:auto;}
+}
+@media (max-width:768px){
+  body{font-size:.96rem;}
+  .pad{padding:2rem 0;}
+  .hero-actions .btn{flex:1 1 auto;}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"INNTRA官网提交补料",
+      "url":"https://www.example-cargo.com/inttra-submit-supplement/",
+      "description":"INNTRA官网提交补料实操指南，涵盖补料提交流程、字段填写要点、常见报错与自查清单。",
+      "inLanguage":"zh-CN"
+    },
+    {
+      "@type":"Organization",
+      "name":"INNTRA补料服务台",
+      "url":"https://www.example-cargo.com/",
+      "logo":"https://www.example-cargo.com/logo.png",
+      "areaServed":"中国",
+      "description":"面向出口企业与货代的INNTRA补料提交支持与流程咨询。"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {
+          "@type":"Question",
+          "name":"INNTRA官网提交补料需要准备哪些资料？",
+          "acceptedAnswer":{"@type":"Answer","text":"通常需要订舱号或提单号、收发货人完整英文信息、品名与HS编码、件重体积、箱型箱量、危险品属性以及目的港清关要求。"}
+        },
+        {
+          "@type":"Question",
+          "name":"补料提交后还能修改吗？",
+          "acceptedAnswer":{"@type":"Answer","text":"在截止时间之前一般可以再次提交覆盖，超时后通常进入改单流程并可能产生费用，建议提交前用自查清单逐项确认。"}
+        },
+        {
+          "@type":"Question",
+          "name":"INNTRA提交补料报错怎么办？",
+          "acceptedAnswer":{"@type":"Answer","text":"先核对必填项与字符格式，检查是否使用了中文标点、特殊符号或超长字段，再确认订舱状态是否允许录入补料。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="INNTRA官网提交补料首页">
+      <span class="mark" aria-hidden="true">补</span>
+      <span>INNTRA官网提交补料</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">☰ 菜单</button>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#flow">提交流程</a>
+      <a href="#fields">字段要点</a>
+      <a href="#scenes">常见场景</a>
+      <a href="#error">报错自查</a>
+      <a href="#faq">常见问题</a>
+      <a href="#talk">同行交流</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow"><span class="dot" aria-hidden="true"></span>2026年12月 · 补料提交实务版</span>
+        <h1>INNTRA官网提交补料：<em>一次过关</em>的字段填写与流程指南</h1>
+        <p>从登录入口到提交确认，把 INNTRA 官网提交补料拆成可执行的动作清单。整理订舱状态判断、字段填写口径、截止时间节点与高频报错，帮助出口企业与货代在补料窗口内完成高质量提交。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#flow">查看提交流程 →</a>
+          <a class="btn btn-ghost" href="#error">排查常见报错</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <h2>补料提交前的高频检查</h2>
+        <div class="hero-figure">
+          <img src="https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?auto=format&fit=crop&w=900&q=70"
+               alt="集装箱码头作业场景，对应INNTRA补料提交前的订舱信息核对" loading="lazy" width="900" height="506">
+        </div>
+        <div class="hero-stats">
+          <div><strong>4</strong><span>核心核对环节</span></div>
+          <div><strong>12</strong><span>高频字段</span></div>
+          <div><strong>9</strong><span>常见报错</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 流程 -->
+  <section class="pad" id="flow">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Step by Step</span>
+        <h2>INNTRA官网提交补料的完整流程</h2>
+        <p>补料提交不是一次点击就结束的动作，而是一条从订舱确认到最终提交确认的链路。把每一步拆开看，能显著降低因字段口径不一致而返工的概率。以下流程适用于常规整箱与拼箱场景，危险品与特种箱需额外字段核验。</p>
+      </div>
+      <div class="steps">
+        <article class="step reveal">
+          <div class="num" aria-hidden="true">1</div>
+          <h3>确认订舱状态</h3>
+          <p>在进入补料页面前，先确认订舱是否已确认、是否处于允许录入补料的状态。状态未就绪时强行填写，提交往往无法通过校验。</p>
+        </article>
+        <article class="step reveal">
+          <div class="num" aria-hidden="true">2</div>
+          <h3>锁定截止时间</h3>
+          <p>核对船公司或平台给出的补料截止时间，按本地时区换算，预留至少半个工作日处理异常，避免卡点提交。</p>
+        </article>
+        <article class="step reveal">
+          <div class="num" aria-hidden="true">3</div>
+          <h3>准备英文资料</h3>
+          <p>收发货人全称、地址、联系人、品名描述、HS编码、件重体积与箱型箱量需提前整理为统一文本，减少页面内临时输入错误。</p>
+        </article>
+        <article class="step reveal">
+          <div class="num" aria-hidden="true">4</div>
+          <h3>逐字段填写提交</h3>
+          <p>按页面顺序填写，注意大小写、标点与字符长度限制。涉及多箱时，箱号与封号需一一对应，不要批量粘贴导致错位。</p>
+        </article>
+        <article class="step reveal">
+          <div class="num" aria-hidden="true">5</div>
+          <h3>提交后二次确认</h3>
+          <p>提交成功不等于完成。保存提交回执或页面截图，与订舱代理核对系统内展示的补料版本，确认无缺项。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 字段要点 -->
+  <section class="pad alt" id="fields">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Field Guide</span>
+        <h2>补料字段填写要点与口径对照</h2>
+        <p>INNTRA官网提交补料时，绝大多数退回都发生在少数几个字段。下表按字段类别整理了填写口径，建议在提交前对照检查。</p>
+      </div>
+      <div class="table-wrap reveal">
+        <table>
+          <caption>INNTRA补料提交字段填写要点对照（适用于常规海运出口补料）</caption>
+          <thead>
+            <tr>
+              <th scope="col">字段类别</th>
+              <th scope="col">填写要求</th>
+              <th scope="col">常见问题</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>订舱号 / 提单号</strong></td>
+              <td>与系统确认值完全一致，注意空格与连字符。</td>
+              <td>手工录入漏位，导致查不到对应订单。</td>
+            </tr>
+            <tr>
+              <td><strong>发货人信息</strong></td>
+              <td>英文全称、地址、国家与联系人，按营业执照口径填写。</td>
+              <td>使用中文标点，或地址过长被截断。</td>
+            </tr>
+            <tr>
+              <td><strong>收货人信息</strong></td>
+              <td>需与目的港清关资料一致，含税号或注册号时务必补全。</td>
+              <td>与清关资料不一致，目的港产生更改费用。</td>
+            </tr>
+            <tr>
+              <td><strong>品名与描述</strong></td>
+              <td>避免笼统词汇，补充材质、用途，必要时附 HS 编码。</td>
+              <td>描述过于简略，触发人工审核。</td>
+            </tr>
+            <tr>
+              <td><strong>件重体积</strong></td>
+              <td>数值与单位成对填写，合计与各箱明细能够对平。</td>
+              <td>合计与明细不符，系统校验不通过。</td>
+            </tr>
+            <tr>
+              <td><strong>箱型箱量</strong></td>
+              <td>与订舱确认一致，箱号与封号对应无误。</td>
+              <td>多箱顺序错位，导致后续进港异常。</td>
+            </tr>
+            <tr>
+              <td><strong>危险品属性</strong></td>
+              <td>按 UN 编号、类别、包装等级完整填写。</td>
+              <td>漏填包装等级，补料被退回。</td>
+            </tr>
+            <tr>
+              <td><strong>附加说明</strong></td>
+              <td>仅填写必要条款，避免写入与补料无关的内部备注。</td>
+              <td>备注过长或含敏感字符，无法提交。</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="split" style="margin-top:1.6rem;">
+        <div class="panel reveal">
+          <h3>提交前自查清单</h3>
+          <ul class="checklist">
+            <li><span class="tick" aria-hidden="true">✓</span>订舱号、提单号与系统确认值一致</li>
+            <li><span class="tick" aria-hidden="true">✓</span>收发货人英文信息与清关资料一致</li>
+            <li><span class="tick" aria-hidden="true">✓</span>品名描述可读，HS 编码完整</li>
+            <li><span class="tick" aria-hidden="true">✓</span>件重体积合计与明细能够对平</li>
+            <li><span class="tick" aria-hidden="true">✓</span>箱号与封号一一对应，无重复</li>
+            <li><span class="tick" aria-hidden="true">✓</span>未使用中文标点与非常规特殊符号</li>
+            <li><span class="tick" aria-hidden="true">✓</span>附加说明控制在必要范围</li>
+            <li><span class="tick" aria-hidden="true">✓</span>已保存提交回执或页面截图</li>
+          </ul>
+        </div>
+        <div class="panel reveal">
+          <h3>时间节点建议</h3>
+          <ul class="timeline">
+            <li><strong>截关前 3 个工作日</strong><span>整理收发货人与品名资料，完成内部审核。</span></li>
+            <li><strong>截关前 2 个工作日</strong><span>在 INNTRA 官网提交补料初版，观察系统反馈。</span></li>
+            <li><strong>截关前 1 个工作日</strong><span>处理报错与字段修订，完成二版覆盖提交。</span></li>
+            <li><strong>截止时间前 4 小时</strong><span>做最后一次字段核对，保存回执并同步代理。</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 场景筛选 -->
+  <section class="pad" id="scenes">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Scenarios</span>
+        <h2>不同业务场景下的补料提交策略</h2>
+        <p>同样是 INNTRA官网提交补料，整箱、拼箱、危险品与目的港清关要求的处理重点并不相同。可通过下方标签筛选，快速定位与你业务最接近的场景说明。</p>
+      </div>
+
+      <div class="filterbar" role="group" aria-label="场景筛选与搜索">
+        <button class="chip" data-filter="全部" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="整箱" aria-pressed="false">整箱出口</button>
+        <button class="chip" data-filter="拼箱" aria-pressed="false">拼箱出口</button>
+        <button class="chip" data-filter="危险品" aria-pressed="false">危险品</button>
+        <button class="chip" data-filter="清关" aria-pressed="false">目的港清关</button>
+        <label class="search-box">
+          <span class="ico" aria-hidden="true">🔍</span>
+          <input type="search" id="sceneSearch" placeholder="搜索场景关键词，如箱号、HS编码" aria-label="搜索补料场景">
+        </label>
+      </div>
+      <p class="result-note" id="resultNote" role="status" aria-live="polite"></p>
+
+      <div class="cards" id="sceneCards">
+
+        <article class="card reveal" data-cat="整箱" data-keywords="整箱 箱号 封号 件重体积 提单">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1578575437130-527eed3abbec?auto=format&fit=crop&w=800&q=70"
+                 alt="整箱集装箱装载现场，对应INNTRA补料中的箱号与封号填写" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <span class="tag">整箱</span>
+            <h3>整箱出口：箱号与封号必须一一对应</h3>
+            <p>整箱补料的失误集中在多箱明细错位。建议先在表格中建立箱号、封号、件数、重量、体积的对应行，再逐行填入，避免批量粘贴造成顺序漂移。</p>
+            <div class="card-actions">
+              <button class="mini like" data-count="128">👍 有用 <span>128</span></button>
+              <button class="mini save">☆ 收藏</button>
+              <button class="mini copy">🔗 复制要点</button>
+            </div>
+            <span class="meta">更新于 2026-12-01 · 阅读约 4 分钟</span>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="拼箱" data-keywords="拼箱 品名 HS编码 描述 报关">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1605745341112-85968b19335b?auto=format&fit=crop&w=800&q=70"
+                 alt="仓库拼箱货物分拣场景，对应拼箱补料品名与HS编码填写" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <span class="tag">拼箱</span>
+            <h3>拼箱出口：品名描述要能独立读懂</h3>
+            <p>拼箱补料时品名描述会被多方引用，过于笼统的写法容易触发人工审核。建议补充材质、用途与必要 HS 编码，并保持与报关资料口径一致。</p>
+            <div class="card-actions">
+              <button class="mini like" data-count="96">👍 有用 <span>96</span></button>
+              <button class="mini save">☆ 收藏</button>
+              <button class="mini copy">🔗 复制要点</button>
+            </div>
+            <span class="meta">更新于 2026-11-28 · 阅读约 4 分钟</span>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="危险品" data-keywords="危险品 UN编号 类别 包装等级 补料">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1586769852044-692d6e3703f0?auto=format&fit=crop&w=800&q=70"
+                 alt="危险品货物标识与包装检查，对应危险品补料的UN编号填写" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <span class="tag">危险品</span>
+            <h3>危险品：属性字段缺一不可</h3>
+            <p>危险品补料需完整提供 UN 编号、类别、包装等级与应急联系信息。任一项缺失都可能被系统退回，建议提前与危险品操作岗交叉核验。</p>
+            <div class="card-actions">
+              <button class="mini like" data-count="83">👍 有用 <span>83</span></button>
+              <button class="mini save">☆ 收藏</button>
+              <button class="mini copy">🔗 复制要点</button>
+            </div>
+            <span class="meta">更新于 2026-11-25 · 阅读约 5 分钟</span>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="清关" data-keywords="清关 收货人 税号 目的港 地址">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1566576912321-d58ddd7a6088?auto=format&fit=crop&w=800&q=70"
+                 alt="港口集装箱堆场与清关作业，对应目的港清关补料信息核对" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <span class="tag">清关</span>
+            <h3>目的港清关：收货人信息一次写准</h3>
+            <p>收货人全称、地址、税号或注册号需与目的港清关文件保持一致。信息在补料阶段写准，可以避免到港后改单，减少额外费用与延误。</p>
+            <div class="card-actions">
+              <button class="mini like" data-count="114">👍 有用 <span>114</span></button>
+              <button class="mini save">☆ 收藏</button>
+              <button class="mini copy">🔗 复制要点</button>
+            </div>
+            <span class="meta">更新于 2026-11-22 · 阅读约 4 分钟</span>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="整箱" data-keywords="整箱 截止时间 覆盖提交 版本">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1625244724120-1fd1d34d00f6?auto=format&fit=crop&w=800&q=70"
+                 alt="码头夜色下的集装箱船作业，对应补料截止时间的提交节奏安排" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <span class="tag">整箱</span>
+            <h3>截止时间：留出二次覆盖提交的余量</h3>
+            <p>在 INNTRA 官网提交补料，建议先提交初版再根据反馈修订。把截止时间前四小时作为最后核对节点，确保覆盖提交有足够操作窗口。</p>
+            <div class="card-actions">
+              <button class="mini like" data-count="71">👍 有用 <span>71</span></button>
+              <button class="mini save">☆ 收藏</button>
+              <button class="mini copy">🔗 复制要点</button>
+            </div>
+            <span class="meta">更新于 2026-11-19 · 阅读约 3 分钟</span>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="清关" data-keywords="清关 品名 材质 用途 申报">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1559297434-fae8a1916a79?auto=format&fit=crop&w=800&q=70"
+                 alt="货物查验与单据核对场景，对应补料品名描述与清关一致性要求" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <span class="tag">清关</span>
+            <h3>品名描述：与报关资料保持同一口径</h3>
+            <p>补料中的品名描述会被目的港清关方引用。做法是把报关单上的描述压缩成清晰短句，保留材质与用途，不随意改写核心词。</p>
+            <div class="card-actions">
+              <button class="mini like" data-count="66">👍 有用 <span>66</span></button>
+              <button class="mini save">☆ 收藏</button>
+              <button class="mini copy">🔗 复制要点</button>
+            </div>
+            <span class="meta">更新于 2026-11-16 · 阅读约 3 分钟</span>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 报错自查 -->
+  <section class="pad alt" id="error">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Troubleshooting</span>
+        <h2>INNTRA提交补料报错怎么排查</h2>
+        <p>页面提示报错时，不必急着联系客服。多数问题可以通过以下四类排查方向在十分钟内定位，先自查再求助通常更快。</p>
+      </div>
+      <div class="cards">
+        <article class="card reveal">
+          <div class="card-body">
+            <span class="tag">格式类</span>
+            <h3>字符与格式校验失败</h3>
+            <p>检查是否混入中文标点、全角字符或不可见空格。地址与描述字段有长度限制时，优先删除重复修饰词，保留核心信息。</p>
+          </div>
+        </article>
+        <article class="card reveal">
+          <div class="card-body">
+            <span class="tag">逻辑类</span>
+            <h3>合计与明细不一致</h3>
+            <p>件数、重量、体积的合计需与明细对平。多箱场景下，建议逐箱核对后再提交，避免因四舍五入造成差异。</p>
+          </div>
+        </article>
+        <article class="card reveal">
+          <div class="card-body">
+            <span class="tag">状态类</span>
+            <h3>订舱状态不允许提交</h3>
+            <p>订舱未确认或已进入下一流程时，补料入口可能受限。此时应先与订舱代理确认当前状态，再决定是否走改单路径。</p>
+          </div>
+        </article>
+        <article class="card reveal">
+          <div class="card-body">
+            <span class="tag">权限类</span>
+            <h3>账号权限或角色不足</h3>
+            <p>部分字段仅对特定角色开放。若页面显示字段不可编辑，可确认账号角色配置是否覆盖了当前订单。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="pad" id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2>关于INNTRA官网提交补料的常见问题</h2>
+        <p>以下问题来自日常补料提交过程中的高频疑问，答案按当前通行做法整理，具体以平台与船公司最新规则为准。</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>INNTRA官网提交补料需要准备哪些基础资料？</summary>
+          <p>通常需要订舱号或提单号、收发货人英文全称与地址、品名描述与 HS 编码、件重体积、箱型箱量与箱号封号；涉及危险品时还需 UN 编号、类别与包装等级。资料提前整理成统一文本，可显著减少填写误差。</p>
+        </details>
+        <details>
+          <summary>补料提交后还能修改吗？</summary>
+          <p>在截止时间之前，一般可以再次提交覆盖原版本。超过截止时间后通常转入改单流程，可能产生费用并影响船期安排，因此提交前务必按自查清单逐项确认。</p>
+        </details>
+        <details>
+          <summary>提交补料时出现报错提示，第一步该做什么？</summary>
+          <p>先记录报错原文，再按格式、逻辑、状态、权限四类方向排查。重点检查必填项是否完整、是否混入中文标点、合计与明细是否对平，以及订舱状态是否允许录入补料。</p>
+        </details>
+        <details>
+          <summary>拼箱补料的品名描述写多详细比较合适？</summary>
+          <p>建议写成能独立读懂的短句，包含材质与用途，必要时附 HS 编码，避免使用笼统词汇。同时保持与报关资料同一口径，减少后续核对成本。</p>
+        </details>
+        <details>
+          <summary>补料提交完成后，还需要做哪些收尾动作？</summary>
+          <p>保存提交回执或页面截图，与订舱代理核对系统内展示的补料版本，确认无缺项；如涉及目的港清关信息，可同步一份给客户确认，便于到港后顺利衔接。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 同行交流 -->
+  <section class="pad alt" id="talk">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Community</span>
+        <h2>补料提交经验交流</h2>
+        <p>来自一线操作的补料提交心得。点击按钮可查看作者信息、复制要点或参与反馈，用于持续补充内容。</p>
+      </div>
+      <div class="interact-grid">
+        <article class="note-card reveal">
+          <div class="head">
+            <span class="avatar" aria-hidden="true">陈</span>
+            <div>
+              <div class="name">陈工</div>
+              <div class="role">货代单证主管 · 8 年海运单证经验</div>
+            </div>
+          </div>
+          <p>“我们组的做法是补料资料先在内部表格里过一遍，再逐字段录入。INNTRA官网提交补料这一步只要口径统一，返工率能降下来一大半。”</p>
+          <div class="note-actions">
+            <button class="mini like" data-count="245">👍 有用 <span>245</span></button>
+            <button class="mini author" data-author="陈工｜货代单证主管，长期负责出口补料与改单流程，关注字段口径标准化与团队协作效率。">👤 作者信息</button>
+            <button class="mini copy">🔗 复制链接</button>
+            <button class="mini report">🚩 反馈</button>
+          </div>
+        </article>
+        <article class="note-card reveal">
+          <div class="head">
+            <span class="avatar" aria-hidden="true">林</span>
+            <div>
+              <div class="name">林经理</div>
+              <div class="role">出口企业物流负责人 · 家纺品类</div>
+            </div>
+          </div>
+          <p>“品名描述曾因为写得太笼统被审核过一次，后来把材质和用途写清楚，INNTRA补料提交流程顺畅很多，海关那边核对也更快。”</p>
+          <div class="note-actions">
+            <button class="mini like" data-count="188">👍 有用 <span>188</span></button>
+            <button class="mini author" data-author="林经理｜家纺出口企业物流负责人，主导订舱与补料流程优化，关注目的港清关一致性要求。">👤 作者信息</button>
+            <button class="mini copy">🔗 复制链接</button>
+            <button class="mini report">🚩 反馈</button>
+          </div>
+        </article>
+        <article class="note-card reveal">
+          <div class="head">
+            <span class="avatar" aria-hidden="true">周</span>
+            <div>
+              <div class="name">周工</div>
+              <div class="role">危险品操作专员 · 化工品出口</div>
+            </div>
+          </div>
+          <p>“危险品补料的字段不能省，UN编号、类别、包装等级缺一项都会被退回。我们习惯提交前和仓库再对一遍包装信息。”</p>
+          <div class="note-actions">
+            <button class="mini like" data-count="137">👍 有用 <span>137</span></button>
+            <button class="mini author" data-author="周工｜化工品出口危险品操作专员，负责危险品补料信息核验与应急联系信息维护。">👤 作者信息</button>
+            <button class="mini copy">🔗 复制链接</button>
+            <button class="mini report">🚩 反馈</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="pad" id="contact">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>获取补料提交自查清单与字段模板</h2>
+          <p>留下常用邮箱，我们将发送一份补料提交自查清单与字段填写模板，用于团队内部标准化作业。表单仅在本页做前端校验，不涉及真实提交。</p>
+        </div>
+        <form class="cta-form" id="ctaForm" novalidate>
+          <label for="ctaEmail" style="position:absolute;left:-9999px;">邮箱</label>
+          <input type="email" id="ctaEmail" placeholder="请输入常用邮箱" required>
+          <label for="ctaScene" style="position:absolute;left:-9999px;">业务场景</label>
+          <input type="text" id="ctaScene" placeholder="填写业务场景，如整箱出口">
+          <button class="btn btn-primary" type="submit" style="margin-top:.2rem;">提交领取 →</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>INNTRA官网提交补料</h3>
+        <p style="color:#a9c6cb;">围绕 INNTRA 补料提交的流程指引、字段口径、报错排查与自查清单，帮助出口企业与货代在补料窗口内高效完成作业。</p>
+      </div>
+      <div>
+        <h3>常用入口</h3>
+        <ul>
+          <li><a href="#flow">提交流程</a></li>
+          <li><a href="#fields">字段要点</a></li>
+          <li><a href="#scenes">常见场景</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>问题排查</h3>
+        <ul>
+          <li><a href="#error">报错自查</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#talk">经验交流</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与说明</h3>
+        <ul>
+          <li><a href="#contact">获取自查清单</a></li>
+          <li>内容更新：2026-12-03</li>
+          <li>规则以平台最新发布为准</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 INNTRA官网提交补料 · 补料提交实务资料站</span>
+      <span>本页内容为流程说明与经验整理，具体操作请以平台与承运方规则为准。</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-back" id="modalBack" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="close" id="modalClose" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">信息</h3>
+    <div id="modalBody"></div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 导航高亮 */
+  var sections = ['flow','fields','scenes','error','faq','talk'];
+  var navAnchors = Array.prototype.slice.call(navLinks.querySelectorAll('a'));
+  function updateActive(){
+    var scrollY = window.scrollY + 120;
+    var current = sections[0];
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el && el.offsetTop <= scrollY) current = id;
+    });
+    navAnchors.forEach(function(a){
+      var isActive = a.getAttribute('href') === '#' + current;
+      a.classList.toggle('active', isActive);
+    });
+  }
+  window.addEventListener('scroll', updateActive, {passive:true});
+  updateActive();
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 场景筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#sceneCards .card'));
+  var searchInput = document.getElementById('sceneSearch');
+  var resultNote = document.getElementById('resultNote');
+  var currentFilter = '全部';
+
+  function applyFilter(){
+    var key = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = (currentFilter === '全部') || card.dataset.cat === currentFilter;
+      var text = (card.textContent + ' ' + (card.dataset.keywords || '')).toLowerCase();
+      var keyOk = !key || text.indexOf(key) !== -1;
+      var show = catOk && keyOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    var old = document.getElementById('sceneEmpty');
+    if(old) old.remove();
+    if(visible === 0){
+      var empty = document.createElement('div');
+      empty.className = 'empty';
+      empty.id = 'sceneEmpty';
+      empty.textContent = '没有找到匹配的场景。可以尝试切换标签，或换一个关键词（例如：箱号、HS编码、危险品）。';
+      document.getElementById('sceneCards').appendChild(empty);
+      resultNote.textContent = '当前筛选条件下没有匹配场景。';
+    } else {
+      resultNote.textContent = '当前共显示 ' + visible + ' 条场景说明' + (currentFilter !== '全部' ? '（标签：' + currentFilter + '）' : '') + (key ? '（关键词：' + key + '）' : '') + '。';
+    }
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  var searchTimer;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(applyFilter, 180);
+  });
+  applyFilter();
+
+  /* 点赞 */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like');
+    if(likeBtn){
+      var span = likeBtn.querySelector('span');
+      var base = parseInt(likeBtn.dataset.count, 10) || 0;
+      var liked = likeBtn.classList.toggle('liked');
+      if(liked){
+        span.textContent = base + 1;
+        likeBtn.dataset.count = base + 1;
+        showToast('已标记为有用，感谢你的反馈');
+      } else {
+        span.textContent = base - 1;
+        likeBtn.dataset.count = base - 1;
+        showToast('已取消标记');
+      }
+      return;
+    }
+
+    var saveBtn = e.target.closest('.save');
+    if(saveBtn){
+      var saved = saveBtn.classList.toggle('saved');
+      saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏，可在本页再次取消' : '已取消收藏');
+      return;
+    }
+
+    var copyBtn = e.target.closest('.copy');
+    if(copyBtn){
+      var url = window.location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('链接已复制到剪贴板');
+        }).catch(function(){
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      } else {
+        showToast('当前浏览器不支持一键复制，请手动复制地址栏链接');
+      }
+      return;
+    }
+
+    var authorBtn = e.target.closest('.author');
+    if(authorBtn){
+      openModal('作者信息', '<p>' + authorBtn.dataset.author + '</p><p>如需进一步交流补料提交经验，可在团队内部先做口径统一，再执行提交。</p>');
+      return;
+    }
+
+    var reportBtn = e.target.closest('.report');
+    if(reportBtn){
+      openModal('反馈问题', '<p>如果本页内容与你的实际操作存在差异，欢迎说明具体情况。</p>' +
+        '<label for="rptType">反馈类型</label>' +
+        '<input id="rptType" type="text" placeholder="如：字段说明有误 / 报错描述不完整">' +
+        '<label for="rptText">补充说明</label>' +
+        '<textarea id="rptText" placeholder="请描述你遇到的场景与现象"></textarea>' +
+        '<p class="form-note">提交后仅用于内容校对（前端演示）。</p>' +
+        '<div style="margin-top:.8rem;display:flex;gap:.6rem;flex-wrap:wrap;">' +
+        '<button class="btn btn-primary" id="sendReport" type="button">提交反馈</button>' +
+        '<button class="btn btn-ghost" type="button" id="cancelReport" style="color:var(--brand-dark);border-color:var(--line);background:var(--brand-light);">取消</button>' +
+        '</div>');
+      var sendBtn = document.getElementById('sendReport');
+      var cancelBtn = document.getElementById('cancelReport');
+      if(sendBtn){
+        sendBtn.addEventListener('click', function(){
+          closeModal();
+          showToast('反馈已记录，感谢你的补充');
+        });
+      }
+      if(cancelBtn){
+        cancelBtn.addEventListener('click', closeModal);
+      }
+      return;
+    }
+  });
+
+  /* 弹窗 */
+  var modalBack = document.getElementById('modalBack');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalBody = document.getElementById('modalBody');
+  var modalClose = document.getElementById('modalClose');
+
+  function openModal(title, html){
+    modalTitle.textContent = title;
+    modalBody.innerHTML = html;
+    modalBack.classList.add('open');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeModal(){
+    modalBack.classList.remove('open');
+    document.body.style.overflow = '';
+  }
+  modalClose.addEventListener('click', closeModal);
+  modalBack.addEventListener('click', function(e){
+    if(e.target === modalBack) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modalBack.classList.contains('open')) closeModal();
+  });
+
+  /* 表单前端校验 */
+  var ctaForm = document.getElementById('ctaForm');
+  ctaForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('ctaEmail').value.trim();
+    var scene = document.getElementById('ctaScene').value.trim();
+    var re = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+    if(!re.test(email)){
+      showToast('请输入有效的邮箱地址');
+      document.getElementById('ctaEmail').focus();
+      return;
+    }
+    if(!scene){
+      showToast('请填写你的业务场景');
+      document.getElementById('ctaScene').focus();
+      return;
+    }
+    showToast('信息已通过前端校验，清单模板将发送至 ' + email);
+    ctaForm.reset();
+  });
+
+  /* 滚动显现 */
+  var reveals = Array.prototype.slice.call(document.querySelectorAll('.reveal'));
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          en.target.classList.add('in');
+          io.unobserve(en.target);
+        }
+      });
+    }, {threshold:0.12});
+    reveals.forEach(function(el){ io.observe(el); });
+  } else {
+    reveals.forEach(function(el){ el.classList.add('in'); });
+  }
+})();
+</script>
+</body>
+  </html>
